@@ -16,4 +16,5 @@ Some powershell scripts for text data-mining/cleaning applications
     > **Warning:** This permanently deletes folders with no confirmation prompt. Edit the folder path in the script before running.
 -   Remove trailing spaces and collapse runs of spaces into one in a text file - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/removeExtraSpaces.ps1)
     > **Warning:** This overwrites the file in place with no backup. Back up the file first.
-
+-   Rename all files in a folder to a numbered sequence (e.g. `Invoice_001.pdf`, `Invoice_002.pdf`), with optional prefix and suffix - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/renameFilesSequentially.ps1)
+    > **Warning:** Files are renamed in place with no undo. Back up the folder first. Usage example is in the script comments.
