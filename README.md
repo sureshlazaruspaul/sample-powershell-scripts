@@ -10,3 +10,5 @@ Some powershell scripts for text data-mining/cleaning applications
 -   Rename files whose names start with a month abbreviation (e.g. `jan5.txt`) to a numeric month and day (e.g. `0105.txt`) - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/renameMonthToNumber.ps1)
     > Edit `$filePath` in the script before running. Files are renamed in place, so back them up first. Files that don't match the pattern are skipped.
 -   Merge all CSV files in a folder into one `merged.csv` file - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/mergeCsvFiles.ps1)
+- Delete the files and folders listed in a text file (one per line, relative to a target folder) - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/deleteListedItems.ps1)
+    > **Warning:** This script permanently deletes items with no confirmation prompt. Back up the target folder first and check the list carefully.
