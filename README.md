@@ -22,3 +22,5 @@ Some powershell scripts for text data-mining/cleaning applications
     > **Warning:** This permanently deletes files with no confirmation prompt. Edit the root folder in the script before running.
 -   Find duplicate files in a folder tree by comparing MD5 hashes, and list each group of identical files - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/findDuplicateFiles.ps1)
 -   List the 10 largest files in a folder tree, with their sizes in MB or GB - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/findLargestFiles.ps1)
+-   Export the names of all files in a folder tree (except `.srt` subtitle files) to a `list.txt` file - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/exportFileNames.ps1)
+    > **Note:** Each run adds to `list.txt` rather than replacing it. Delete the old `list.txt` before running again.
