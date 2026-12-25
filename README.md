@@ -20,5 +20,5 @@ Some powershell scripts for text data-mining/cleaning applications
     > **Warning:** Files are renamed in place with no undo. Back up the folder first. Usage example is in the script comments.
 -   Delete log files (`*.log`, and rotated logs like `*.log.2026-12-24` or `*.log.1`) from every `logs` folder under a root folder - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/deleteLogFiles.ps1)
     > **Warning:** This permanently deletes files with no confirmation prompt. Edit the root folder in the script before running.
-
+-   Find duplicate files in a folder tree by comparing MD5 hashes, and list each group of identical files - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/findDuplicateFiles.ps1)
 
