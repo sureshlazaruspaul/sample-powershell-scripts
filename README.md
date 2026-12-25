@@ -7,3 +7,5 @@ Some powershell scripts for text data-mining/cleaning applications
 -   Merge multiple text files into one file - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/mergeAllTxtFiles.ps1)
 -   Zip a folder into a ZIP file, renaming any existing ZIP to a timestamped backup first - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/zipFolder.ps1)
     > Edit the `$SourceFolder` and `$DestinationZip` values before running.
+- Rename files whose names start with a month abbreviation (e.g. `jan5.txt`) to a numeric month and day (e.g. `0105.txt`) - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/renameMonthToNumber.ps1)
+    > Edit `$filePath` in the script before running. Files are renamed in place, so back them up first. Files that don't match the pattern are skipped.
