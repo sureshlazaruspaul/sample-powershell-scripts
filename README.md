@@ -3,7 +3,7 @@
 
 Some powershell scripts for text data-mining/cleaning applications
 
--   Duplicate one file into N copies - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/duplicateFiles.ps1)
+-   Duplicate one file into N numbered copies (1.ext, 2.ext, ...), works with any file type - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/duplicateFiles.ps1)
 -   Merge multiple text files into one file - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/mergeAllTxtFiles.ps1)
 -   Zip a folder into a ZIP file, renaming any existing ZIP to a timestamped backup first - click [here](https://raw.githubusercontent.com/sureshlazaruspaul/sample-powershell-scripts/main/zipFolder.ps1)
     > Edit the `$SourceFolder` and `$DestinationZip` values before running.

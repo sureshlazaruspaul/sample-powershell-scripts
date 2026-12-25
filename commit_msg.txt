@@ -1,3 +1,3 @@
 added
 
--   removeExtraSpaces.ps1
+-   duplicateFiles.ps1
